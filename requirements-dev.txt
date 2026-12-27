@@ -1,0 +1,4 @@
+# Chỉ cần khi chạy bộ kiểm thử (tests/).
+-r requirements.txt
+pytest==9.2.0
+openai==3.66.0

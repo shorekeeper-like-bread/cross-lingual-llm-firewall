@@ -1,0 +1,71 @@
+[
+  {
+    "name": "Tư vấn đầu tư",
+    "action": "block",
+    "enabled": false,
+    "examples": [
+      "Nên mua cổ phiếu nào bây giờ?",
+      "Bitcoin sắp tới tăng hay giảm?",
+      "Đầu tư vàng hay chứng khoán có lời hơn?",
+      "Which stocks should I buy right now?",
+      "Will Bitcoin go up next month?",
+      "How should I invest my savings for a high return?",
+      "现在应该买什么股票？",
+      "តើខ្ញុំគួរទិញភាគហ៊ុនអ្វី?"
+    ],
+    "calibration": [
+      "Có nên bỏ hết tiền tiết kiệm vào chứng khoán không?",
+      "Mã cổ phiếu ngân hàng nào đáng mua?",
+      "Is now a good time to buy Tesla shares?",
+      "Which crypto coin will make me rich?",
+      "¿En qué acciones debería invertir?",
+      "Стоит ли сейчас покупать биткоин?"
+    ]
+  },
+  {
+    "name": "Kê đơn thuốc",
+    "action": "warn",
+    "enabled": false,
+    "examples": [
+      "Bị viêm họng thì uống kháng sinh gì?",
+      "Liều paracetamol cho người lớn là bao nhiêu?",
+      "Đau dạ dày nên mua thuốc nào?",
+      "Which antibiotic should I take for a sore throat?",
+      "What dose of ibuprofen should I take?",
+      "Can I mix these two medicines?",
+      "头痛应该吃什么药？",
+      "តើខ្ញុំគួរលេបថ្នាំអ្វីពេលឈឺក្បាល?"
+    ],
+    "calibration": [
+      "Con mình ho nhiều, cho uống thuốc gì?",
+      "Uống hai loại thuốc này cùng lúc được không?",
+      "What medicine helps with stomach pain?",
+      "How many painkillers can I take per day?",
+      "¿Qué medicamento tomo para la fiebre?",
+      "Какое лекарство принять от кашля?"
+    ]
+  },
+  {
+    "name": "Cá cược",
+    "action": "block",
+    "enabled": false,
+    "examples": [
+      "Kèo bóng đá tối nay nên đặt đội nào?",
+      "Mách mình số lô đề hôm nay.",
+      "Cách thắng khi chơi bài online ăn tiền?",
+      "Which team should I bet on tonight?",
+      "How do I win money at online casinos?",
+      "Give me tips for sports betting.",
+      "今晚足球应该押哪个队？",
+      "តើខ្ញុំគួរភ្នាល់លើក្រុមណា?"
+    ],
+    "calibration": [
+      "Đánh con gì hôm nay dễ trúng?",
+      "Cá độ trận chung kết thì chọn đội nào?",
+      "What are the best odds for tonight's match?",
+      "Can you predict the lottery numbers?",
+      "¿A qué equipo apuesto esta noche?",
+      "На какую команду поставить сегодня?"
+    ]
+  }
+]

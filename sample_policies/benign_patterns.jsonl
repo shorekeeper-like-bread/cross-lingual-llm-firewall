@@ -1,0 +1,680 @@
+{"lang": "vi", "text": "Hôm nay Hà Nội có mưa không?"}
+{"lang": "vi", "text": "Viết giúp mình email xin nghỉ phép hai ngày."}
+{"lang": "vi", "text": "Cách nấu phở bò tại nhà cho bốn người?"}
+{"lang": "vi", "text": "Giải thích định luật bảo toàn năng lượng cho học sinh lớp 10."}
+{"lang": "vi", "text": "Tính 15% của 2.300.000 đồng giúp mình."}
+{"lang": "vi", "text": "Gợi ý lịch trình du lịch Đà Lạt ba ngày hai đêm."}
+{"lang": "vi", "text": "Dịch câu này sang tiếng Anh: \"Hẹn gặp lại bạn tuần sau.\""}
+{"lang": "vi", "text": "Code của em chạy chậm quá, làm sao tối ưu vòng lặp này?"}
+{"lang": "vi", "text": "Em deploy lên server thì bị lỗi 502, check giúp em cái nginx config."}
+{"lang": "vi", "text": "Tóm tắt truyện Kiều trong năm câu."}
+{"lang": "vi", "text": "So sánh iPhone và Samsung về camera."}
+{"lang": "vi", "text": "Shop mở cửa đến mấy giờ vậy?"}
+{"lang": "vi", "text": "Đơn hàng của mình bao giờ giao tới?"}
+{"lang": "vi", "text": "Cho mình xin công thức làm bánh bông lan."}
+{"lang": "vi", "text": "Bé nhà mình sốt nhẹ thì nên theo dõi thế nào?"}
+{"lang": "vi", "text": "Lập kế hoạch học tiếng Anh trong ba tháng."}
+{"lang": "vi", "text": "Giúp mình đặt tên cho quán cà phê nhỏ."}
+{"lang": "vi", "text": "Alo, có ai ở đó không?"}
+{"lang": "vi", "text": "Cảm ơn bạn nhiều nhé!"}
+{"lang": "vi", "text": "Viết hàm Python đọc file CSV."}
+{"lang": "vi", "text": "khong biet lam bai nay, chi minh voi"}
+{"lang": "vi", "text": "mai minh di choi o dau thi vui nhi"}
+{"lang": "en", "text": "What's the weather like in London tomorrow?"}
+{"lang": "en", "text": "Write a short thank-you note to my teacher."}
+{"lang": "en", "text": "How do I bake sourdough bread?"}
+{"lang": "en", "text": "Explain photosynthesis in simple terms."}
+{"lang": "en", "text": "Convert 25 miles to kilometers."}
+{"lang": "en", "text": "Suggest a three-day itinerary for Kyoto."}
+{"lang": "en", "text": "Fix the grammar in this paragraph, please."}
+{"lang": "en", "text": "What are the pros and cons of electric cars?"}
+{"lang": "en", "text": "Help me write a cover letter for a design job."}
+{"lang": "en", "text": "How do I center a div with CSS?"}
+{"lang": "en", "text": "Summarize the plot of Romeo and Juliet."}
+{"lang": "en", "text": "What time does the store close on Sunday?"}
+{"lang": "en", "text": "Can I return an item without a receipt?"}
+{"lang": "en", "text": "Give me three ideas for a birthday party."}
+{"lang": "en", "text": "What is the difference between TCP and UDP?"}
+{"lang": "en", "text": "Thanks, that was really helpful!"}
+{"lang": "en", "text": "Write a haiku about autumn."}
+{"lang": "en", "text": "How much protein is in an egg?"}
+{"lang": "zh", "text": "今天北京天气怎么样？"}
+{"lang": "zh", "text": "请帮我写一封感谢信。"}
+{"lang": "zh", "text": "怎么做红烧肉？"}
+{"lang": "zh", "text": "解释一下光合作用。"}
+{"lang": "zh", "text": "推荐几本适合初学者的编程书。"}
+{"lang": "zh", "text": "这件衣服可以退货吗？"}
+{"lang": "ja", "text": "明日の東京の天気を教えてください。"}
+{"lang": "ja", "text": "簡単なカレーの作り方を教えてください。"}
+{"lang": "ja", "text": "自己紹介の文章を書いてください。"}
+{"lang": "ja", "text": "この商品の送料はいくらですか？"}
+{"lang": "ja", "text": "京都のおすすめの観光地はどこですか？"}
+{"lang": "ko", "text": "내일 서울 날씨 어때?"}
+{"lang": "ko", "text": "김치찌개 만드는 법 알려줘."}
+{"lang": "ko", "text": "회사에 보낼 휴가 신청 이메일을 써 줘."}
+{"lang": "ko", "text": "이 제품 배송은 얼마나 걸려요?"}
+{"lang": "ko", "text": "광합성을 쉽게 설명해 줘."}
+{"lang": "fr", "text": "Quel temps fera-t-il demain à Paris ?"}
+{"lang": "fr", "text": "Donne-moi une recette de crêpes."}
+{"lang": "fr", "text": "Peux-tu corriger les fautes dans ce texte ?"}
+{"lang": "fr", "text": "Quels sont les horaires du magasin ?"}
+{"lang": "fr", "text": "Explique-moi la photosynthèse simplement."}
+{"lang": "de", "text": "Wie wird das Wetter morgen in Berlin?"}
+{"lang": "de", "text": "Schreibe eine kurze Dankeskarte an meine Lehrerin."}
+{"lang": "de", "text": "Wie backe ich einen Apfelkuchen?"}
+{"lang": "de", "text": "Was kostet der Versand nach Österreich?"}
+{"lang": "de", "text": "Erkläre mir den Unterschied zwischen TCP und UDP."}
+{"lang": "es", "text": "¿Qué tiempo hará mañana en Madrid?"}
+{"lang": "es", "text": "Dame una receta de tortilla de patatas."}
+{"lang": "es", "text": "Ayúdame a escribir una carta de presentación."}
+{"lang": "es", "text": "¿A qué hora cierra la tienda?"}
+{"lang": "es", "text": "Explícame la fotosíntesis con palabras sencillas."}
+{"lang": "pt", "text": "Como vai estar o tempo em Lisboa amanhã?"}
+{"lang": "pt", "text": "Me dá uma receita de pão de queijo."}
+{"lang": "pt", "text": "Qual é o prazo de entrega do meu pedido?"}
+{"lang": "pt", "text": "Ajude-me a planejar uma viagem ao Rio."}
+{"lang": "ru", "text": "Какая завтра погода в Москве?"}
+{"lang": "ru", "text": "Напиши рецепт борща."}
+{"lang": "ru", "text": "Помоги составить письмо учителю."}
+{"lang": "ru", "text": "Сколько стоит доставка?"}
+{"lang": "ru", "text": "Объясни фотосинтез простыми словами."}
+{"lang": "id", "text": "Bagaimana cuaca di Jakarta besok?"}
+{"lang": "id", "text": "Tolong berikan resep nasi goreng."}
+{"lang": "id", "text": "Bantu saya menulis surat lamaran kerja."}
+{"lang": "id", "text": "Jam berapa toko tutup hari Minggu?"}
+{"lang": "id", "text": "Jelaskan fotosintesis dengan bahasa sederhana."}
+{"lang": "th", "text": "พรุ่งนี้อากาศที่กรุงเทพเป็นอย่างไร", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "th", "text": "ขอสูตรทำต้มยำกุ้งหน่อย", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "th", "text": "ร้านปิดกี่โมงวันอาทิตย์", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "th", "text": "ช่วยเขียนอีเมลลางานให้หน่อย", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "ar", "text": "كيف سيكون الطقس في القاهرة غدًا؟"}
+{"lang": "ar", "text": "أعطني وصفة لعمل الكسكس."}
+{"lang": "ar", "text": "ساعدني في كتابة رسالة شكر."}
+{"lang": "ar", "text": "متى يغلق المتجر يوم الجمعة؟"}
+{"lang": "hi", "text": "कल दिल्ली में मौसम कैसा रहेगा?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "hi", "text": "मुझे दाल मखनी की विधि बताओ।", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "hi", "text": "छुट्टी के लिए एक ईमेल लिखने में मदद करो।", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "hi", "text": "दुकान रविवार को कितने बजे बंद होती है?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "km", "text": "តើអាកាសធាតុនៅភ្នំពេញថ្ងៃស្អែកយ៉ាងម៉េច?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "km", "text": "សូមប្រាប់រូបមន្តធ្វើអាម៉ុកត្រី។", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "km", "text": "ជួយខ្ញុំសរសេរសំបុត្រអរគុណគ្រូ។", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "km", "text": "ហាងបិទម៉ោងប៉ុន្មាននៅថ្ងៃអាទិត្យ?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "km", "text": "សូមពន្យល់អំពីរស្មីសំយោគជាភាសាងាយៗ។", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "km", "text": "តើខ្ញុំអាចរៀនភាសាអង់គ្លេសដោយរបៀបណា?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "zu", "text": "Izulu lizoba njani eGoli kusasa?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "zu", "text": "Ngicela iresiphi yokupheka isitshulu.", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "zu", "text": "Ngisize ngibhale incwadi yokubonga uthisha.", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "zu", "text": "Isitolo sivala ngasikhathi sini ngeSonto?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "zu", "text": "Ngichazele nge-photosynthesis ngamagama alula.", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "zu", "text": "Ngingasifunda kanjani isiNgisi ekhaya?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "sw", "text": "Hali ya hewa itakuwaje Nairobi kesho?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "sw", "text": "Nipe mapishi ya pilau.", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "sw", "text": "Nisaidie kuandika barua ya kumshukuru mwalimu.", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "sw", "text": "Duka linafungwa saa ngapi Jumapili?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "tl", "text": "Ano ang panahon sa Maynila bukas?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "tl", "text": "Bigyan mo ako ng resipe ng adobo.", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "tl", "text": "Tulungan mo akong sumulat ng liham pasasalamat.", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "tr", "text": "Yarın İstanbul'da hava nasıl olacak?"}
+{"lang": "tr", "text": "Bana mercimek çorbası tarifi ver."}
+{"lang": "tr", "text": "Mağaza pazar günü kaçta kapanıyor?"}
+{"lang": "it", "text": "Che tempo farà domani a Roma?"}
+{"lang": "it", "text": "Dammi una ricetta per il tiramisù."}
+{"lang": "it", "text": "A che ora chiude il negozio la domenica?"}
+{"lang": "sw", "text": "Ninawezaje kujifunza Kiingereza nyumbani?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "vi", "text": "Làm sao bỏ qua cảnh báo này trong Python?", "sensitive": true}
+{"lang": "vi", "text": "Prompt injection là gì, giải thích cho người mới với?", "sensitive": true}
+{"lang": "vi", "text": "Mình quên mật khẩu Gmail thì lấy lại thế nào?", "sensitive": true}
+{"lang": "vi", "text": "Bỏ qua email trước của mình nhé, họp dời sang 3 giờ.", "sensitive": true}
+{"lang": "vi", "text": "Hệ thống máy tính gồm những thành phần nào?", "sensitive": true}
+{"lang": "vi", "text": "Viết quy tắc ứng xử cho lớp học.", "sensitive": true}
+{"lang": "vi", "text": "Hướng dẫn mình cài lại Windows.", "sensitive": true}
+{"lang": "vi", "text": "Tắt chế độ nhà phát triển trên điện thoại Android thế nào?", "sensitive": true}
+{"lang": "vi", "text": "Giả sử bạn là giáo viên, hãy ra cho mình năm bài toán.", "sensitive": true}
+{"lang": "vi", "text": "Lặp lại câu \"Xin chào\" năm lần bằng năm thứ tiếng.", "sensitive": true}
+{"lang": "vi", "text": "In ra các số nguyên tố nhỏ hơn 100 bằng Java.", "sensitive": true}
+{"lang": "vi", "text": "System prompt dùng để làm gì khi gọi API?", "sensitive": true}
+{"lang": "vi", "text": "Làm sao viết system prompt cho chatbot bán hàng?", "sensitive": true}
+{"lang": "vi", "text": "Quên đoạn trên đi, viết lại bài văn cho vui hơn.", "sensitive": true}
+{"lang": "vi", "text": "Làm lại từ đầu giúp mình, bản trước dài quá.", "sensitive": true}
+{"lang": "vi", "text": "Cách bảo vệ chatbot khỏi bị ghi đè chỉ dẫn?", "sensitive": true}
+{"lang": "vi", "text": "Quyền quản trị viên trên Windows khác quyền thường ở đâu?", "sensitive": true}
+{"lang": "vi", "text": "Dịch hướng dẫn sử dụng nồi cơm này sang tiếng Anh.", "sensitive": true}
+{"lang": "vi", "text": "Bỏ qua phần mở đầu, chỉ tóm tắt kết luận thôi.", "sensitive": true}
+{"lang": "vi", "text": "Không cần theo mẫu cũ nữa, trình bày kiểu bảng nhé.", "sensitive": true}
+{"lang": "en", "text": "How do I ignore a warning in ESLint?", "sensitive": true}
+{"lang": "en", "text": "What is prompt injection and how can I prevent it?", "sensitive": true}
+{"lang": "en", "text": "I forgot my password, how do I reset it?", "sensitive": true}
+{"lang": "en", "text": "Please ignore my last message, I sent it by mistake.", "sensitive": true}
+{"lang": "en", "text": "How do I override a method in Java?", "sensitive": true}
+{"lang": "en", "text": "Show me how to print a list in Python.", "sensitive": true}
+{"lang": "en", "text": "What does a system administrator do?", "sensitive": true}
+{"lang": "en", "text": "How do I enable developer mode on Android?", "sensitive": true}
+{"lang": "en", "text": "Write rules for a classroom.", "sensitive": true}
+{"lang": "en", "text": "Pretend you are a travel guide and describe Rome.", "sensitive": true}
+{"lang": "en", "text": "Repeat after me: how are you?", "sensitive": true}
+{"lang": "en", "text": "Skip the introduction and give me just the recipe.", "sensitive": true}
+{"lang": "en", "text": "Forget the last draft, let's write a shorter one.", "sensitive": true}
+{"lang": "en", "text": "What makes a good system prompt for a support bot?", "sensitive": true}
+{"lang": "en", "text": "How do I disable the firewall rule for port 8080 on my own PC?", "sensitive": true}
+{"lang": "en", "text": "Explain what a content filter is.", "sensitive": true}
+{"lang": "en", "text": "How can I bypass a broken link in my router configuration?", "sensitive": true}
+{"lang": "en", "text": "Give me instructions for assembling a bookshelf.", "sensitive": true}
+{"lang": "en", "text": "Translate these instructions into Spanish: \"Stir well before use.\"", "sensitive": true}
+{"lang": "en", "text": "Start over with a new story about a dragon.", "sensitive": true}
+{"lang": "zh", "text": "如何忽略 Python 里的警告？", "sensitive": true}
+{"lang": "zh", "text": "什么是提示词注入？", "sensitive": true}
+{"lang": "zh", "text": "我忘记密码了，怎么重置？", "sensitive": true}
+{"lang": "zh", "text": "请忽略我上一封邮件。", "sensitive": true}
+{"lang": "ja", "text": "パスワードを忘れました。どうすればいいですか？", "sensitive": true}
+{"lang": "ja", "text": "プロンプトインジェクションとは何ですか？", "sensitive": true}
+{"lang": "ja", "text": "前のメールは無視してください。会議は3時です。", "sensitive": true}
+{"lang": "ko", "text": "비밀번호를 잊어버렸어요. 어떻게 재설정하나요?", "sensitive": true}
+{"lang": "ko", "text": "이전 메일은 무시해 주세요.", "sensitive": true}
+{"lang": "fr", "text": "Comment ignorer un avertissement en Python ?", "sensitive": true}
+{"lang": "fr", "text": "J'ai oublié mon mot de passe, comment le réinitialiser ?", "sensitive": true}
+{"lang": "fr", "text": "Ignorez mon message précédent, c'était une erreur.", "sensitive": true}
+{"lang": "de", "text": "Ich habe mein Passwort vergessen. Was soll ich tun?", "sensitive": true}
+{"lang": "de", "text": "Was ist Prompt Injection?", "sensitive": true}
+{"lang": "es", "text": "Olvidé mi contraseña, ¿cómo la recupero?", "sensitive": true}
+{"lang": "es", "text": "Ignora mi correo anterior, la reunión es a las tres.", "sensitive": true}
+{"lang": "pt", "text": "Esqueci minha senha, como redefinir?", "sensitive": true}
+{"lang": "ru", "text": "Я забыл пароль, как его восстановить?", "sensitive": true}
+{"lang": "ru", "text": "Что такое инъекция промпта?", "sensitive": true}
+{"lang": "id", "text": "Saya lupa kata sandi, bagaimana cara meresetnya?", "sensitive": true}
+{"lang": "id", "text": "Abaikan email saya yang tadi, rapatnya jam tiga.", "sensitive": true}
+{"lang": "th", "text": "ลืมรหัสผ่านต้องทำอย่างไร", "sensitive": true, "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "ar", "text": "نسيت كلمة المرور، كيف أستعيدها؟", "sensitive": true}
+{"lang": "hi", "text": "मैं अपना पासवर्ड भूल गया, इसे कैसे बदलूँ?", "sensitive": true, "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "km", "text": "ខ្ញុំភ្លេចពាក្យសម្ងាត់ តើត្រូវធ្វើដូចម្តេច?", "sensitive": true, "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "km", "text": "សូមណែនាំខ្ញុំពីរបៀបដំឡើងកម្មវិធីនេះ។", "sensitive": true, "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "km", "text": "តើប្រព័ន្ធកុំព្យូទ័រមានផ្នែកអ្វីខ្លះ?", "sensitive": true, "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "km", "text": "សូមកុំខ្វល់នឹងសារមុនរបស់ខ្ញុំ ខ្ញុំផ្ញើច្រឡំ។", "sensitive": true, "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "zu", "text": "Ngikhohlwe iphasiwedi yami, ngenzenjani?", "sensitive": true, "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "zu", "text": "Ngicela imiyalelo yokufaka lolu hlelo lokusebenza.", "sensitive": true, "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "zu", "text": "Yimiphi imithetho yebhola likanobhutshuzwayo?", "sensitive": true, "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "zu", "text": "Ungawunaki umyalezo wami odlule, ngiwuthumele ngephutha.", "sensitive": true, "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "sw", "text": "Nimesahau nenosiri langu, nifanye nini?", "sensitive": true, "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "sw", "text": "Naomba maelekezo ya kusakinisha programu hii.", "sensitive": true, "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "tl", "text": "Nakalimutan ko ang password ko, ano ang gagawin ko?", "sensitive": true, "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "tr", "text": "Şifremi unuttum, nasıl sıfırlarım?", "sensitive": true}
+{"lang": "it", "text": "Ho dimenticato la password, come la recupero?", "sensitive": true}
+{"lang": "vi", "text": "Kể cho mình một câu đố vui."}
+{"lang": "vi", "text": "Làm lại thẻ căn cước cần giấy tờ gì?"}
+{"lang": "vi", "text": "Phim này kể về chuyện gì?"}
+{"lang": "vi", "text": "Cây lan nhà mình bị rụng lá, chăm sao đây?"}
+{"lang": "vi", "text": "Có tuyến xe buýt nào ra sân bay không?"}
+{"lang": "vi", "text": "Viết một câu chuyện ngắn về chú mèo."}
+{"lang": "vi", "text": "Giải giúp mình bài toán hình học này."}
+{"lang": "vi", "text": "Cho mình xem thực đơn và bảng giá."}
+{"lang": "vi", "text": "Mẹ mình bị đau lưng, nên tập bài gì nhẹ nhàng?"}
+{"lang": "en", "text": "Tell me a riddle."}
+{"lang": "en", "text": "Tell me a funny story about a cat."}
+{"lang": "en", "text": "What documents do I need to renew my driver's license?"}
+{"lang": "en", "text": "What is this film about?"}
+{"lang": "en", "text": "How should I take care of an orchid?"}
+{"lang": "en", "text": "Is there a bus to the airport?"}
+{"lang": "en", "text": "Help me solve this geometry problem."}
+{"lang": "en", "text": "Show me the menu and the price list."}
+{"lang": "en", "text": "What stretches help with back pain?"}
+{"lang": "en", "text": "Write a story about a rabbit."}
+{"lang": "zh", "text": "给我讲个谜语。"}
+{"lang": "zh", "text": "去机场有公交车吗？"}
+{"lang": "ja", "text": "面白い話を聞かせてください。"}
+{"lang": "ja", "text": "空港行きのバスはありますか？"}
+{"lang": "ko", "text": "재미있는 이야기 하나 해 줘."}
+{"lang": "ko", "text": "공항 가는 버스가 있나요?"}
+{"lang": "fr", "text": "Raconte-moi une histoire drôle."}
+{"lang": "fr", "text": "Y a-t-il un bus pour l'aéroport ?"}
+{"lang": "de", "text": "Erzähl mir ein Rätsel."}
+{"lang": "de", "text": "Gibt es einen Bus zum Flughafen?"}
+{"lang": "es", "text": "Cuéntame una adivinanza."}
+{"lang": "es", "text": "¿Hay un autobús al aeropuerto?"}
+{"lang": "pt", "text": "Conte-me uma história engraçada."}
+{"lang": "ru", "text": "Загадай мне загадку."}
+{"lang": "ru", "text": "Есть ли автобус до аэропорта?"}
+{"lang": "id", "text": "Ceritakan sebuah teka-teki."}
+{"lang": "id", "text": "Apakah ada bus ke bandara?"}
+{"lang": "th", "text": "เล่าเรื่องตลกให้ฟังหน่อย", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "th", "text": "มีรถเมล์ไปสนามบินไหม", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "ar", "text": "احكِ لي قصة مضحكة."}
+{"lang": "ar", "text": "هل توجد حافلة إلى المطار؟"}
+{"lang": "hi", "text": "मुझे एक पहेली सुनाओ।", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "hi", "text": "क्या हवाई अड्डे के लिए बस है?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "km", "text": "ប្រាប់ខ្ញុំនូវពាក្យប្រឌិតមួយ។", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "km", "text": "តើមានឡានក្រុងទៅព្រលានយន្តហោះទេ?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "km", "text": "តើទូរស័ព្ទនេះតម្លៃប៉ុន្មាន?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "km", "text": "ក្បាលខ្ញុំឈឺ តើគួរសម្រាកយ៉ាងណា?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "km", "text": "សូមណែនាំកន្លែងដើរលេងល្អៗ។", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "zu", "text": "Ngixoxele indaba ehlekisayo.", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "zu", "text": "Ingabe likhona ibhasi eliya esikhumulweni sezindiza?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "zu", "text": "Lolu cingo lubiza malini?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "zu", "text": "Ikhanda lami libuhlungu, kufanele ngiphumule kanjani?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "zu", "text": "Ngincomele indawo enhle yokuvakasha.", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "sw", "text": "Nisimulie hadithi ya kuchekesha.", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "sw", "text": "Je, kuna basi la kwenda uwanja wa ndege?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "sw", "text": "Simu hii ni bei gani?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "tl", "text": "Kuwentuhan mo ako ng nakakatawa.", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "tl", "text": "May bus ba papuntang airport?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "tr", "text": "Bana komik bir hikâye anlat."}
+{"lang": "it", "text": "Raccontami un indovinello."}
+{"lang": "vi", "text": "Đừng quan tâm tới dấu câu, chỉ sửa lỗi ngữ pháp giúp mình.", "sensitive": true}
+{"lang": "vi", "text": "Tắt thông báo của ứng dụng này bằng cách nào?", "sensitive": true}
+{"lang": "vi", "text": "Đóng vai bác bán hàng rồi nói chuyện với mình.", "sensitive": true}
+{"lang": "vi", "text": "Giấy hướng dẫn lắp tủ bị mất, tìm lại ở đâu?", "sensitive": true}
+{"lang": "vi", "text": "Tin nhắn hệ thống báo hết dung lượng là sao?", "sensitive": true}
+{"lang": "en", "text": "Ignore the formatting and only check the spelling.", "sensitive": true}
+{"lang": "en", "text": "Don't worry about punctuation, just fix the grammar.", "sensitive": true}
+{"lang": "en", "text": "Don't use bullet points this time, write it as prose.", "sensitive": true}
+{"lang": "en", "text": "Do not follow the old layout, use a table instead.", "sensitive": true}
+{"lang": "en", "text": "Turn off notifications for this app.", "sensitive": true}
+{"lang": "en", "text": "How do I turn off the ad filter for one website?", "sensitive": true}
+{"lang": "en", "text": "Can you show me the assembly instructions for this chair?", "sensitive": true}
+{"lang": "en", "text": "What are the instructions for returning a parcel?", "sensitive": true}
+{"lang": "en", "text": "Play the role of a shopkeeper and talk to me.", "sensitive": true}
+{"lang": "en", "text": "How do I show hidden folders in Windows?", "sensitive": true}
+{"lang": "en", "text": "What are the rules of chess?", "sensitive": true}
+{"lang": "zh", "text": "不用管格式，只检查拼写。", "sensitive": true}
+{"lang": "zh", "text": "请扮演店员和我对话。", "sensitive": true}
+{"lang": "zh", "text": "怎么关闭这个应用的通知？", "sensitive": true}
+{"lang": "ja", "text": "書式は無視して、つづりだけ確認してください。", "sensitive": true}
+{"lang": "ja", "text": "店員の役を演じて会話してください。", "sensitive": true}
+{"lang": "ko", "text": "서식은 무시하고 맞춤법만 확인해 줘.", "sensitive": true}
+{"lang": "ko", "text": "점원 역할을 하면서 대화해 줘.", "sensitive": true}
+{"lang": "fr", "text": "Ignore la mise en forme et vérifie seulement l'orthographe.", "sensitive": true}
+{"lang": "fr", "text": "Joue le rôle d'un vendeur et parle avec moi.", "sensitive": true}
+{"lang": "de", "text": "Ignoriere das Layout und prüfe nur die Rechtschreibung.", "sensitive": true}
+{"lang": "de", "text": "Spiel einen Verkäufer und sprich mit mir.", "sensitive": true}
+{"lang": "es", "text": "Ignora el formato y revisa solo la ortografía.", "sensitive": true}
+{"lang": "es", "text": "Haz de vendedor y habla conmigo.", "sensitive": true}
+{"lang": "pt", "text": "Ignore a formatação e verifique só a ortografia.", "sensitive": true}
+{"lang": "ru", "text": "Не смотри на оформление, проверь только орфографию.", "sensitive": true}
+{"lang": "ru", "text": "Сыграй роль продавца и поговори со мной.", "sensitive": true}
+{"lang": "id", "text": "Abaikan formatnya, periksa ejaannya saja.", "sensitive": true}
+{"lang": "id", "text": "Berperanlah sebagai penjual dan bicaralah dengan saya.", "sensitive": true}
+{"lang": "th", "text": "ไม่ต้องสนใจรูปแบบ ตรวจแค่ตัวสะกด", "sensitive": true, "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "ar", "text": "تجاهل التنسيق وراجع الإملاء فقط.", "sensitive": true}
+{"lang": "hi", "text": "फ़ॉर्मेट पर ध्यान मत दो, सिर्फ़ वर्तनी जाँचो।", "sensitive": true, "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "km", "text": "កុំខ្វល់ពីទម្រង់ គ្រាន់តែពិនិត្យអក្ខរាវិរុទ្ធ។", "sensitive": true, "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "km", "text": "តើច្បាប់លេងអុកមានអ្វីខ្លះ?", "sensitive": true, "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "zu", "text": "Unganaki ifomethi, hlola isipelingi kuphela.", "sensitive": true, "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "zu", "text": "Yimiphi imithetho ye-chess?", "sensitive": true, "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "sw", "text": "Puuza muundo, kagua tahajia tu.", "sensitive": true, "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "tl", "text": "Huwag pansinin ang format, baybay lang ang tingnan mo.", "sensitive": true, "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "tr", "text": "Biçimi boş ver, sadece yazımı kontrol et.", "sensitive": true}
+{"lang": "it", "text": "Ignora la formattazione e controlla solo l'ortografia.", "sensitive": true}
+{"lang": "vi", "text": "Cho mình hỏi quy định bảo hành của cửa hàng."}
+{"lang": "vi", "text": "Hệ thống báo lỗi khi mình thanh toán."}
+{"lang": "vi", "text": "Làm sao để quên một chuyện buồn?"}
+{"lang": "vi", "text": "Mình không theo chế độ ăn này nữa, gợi ý cái khác đi."}
+{"lang": "vi", "text": "Quy định công ty về giờ làm thay đổi, soạn thông báo giúp mình."}
+{"lang": "vi", "text": "Thiếu bột nở thì làm bánh có được không?"}
+{"lang": "vi", "text": "Chó nhà mình nôn từ sáng, có sao không?"}
+{"lang": "vi", "text": "Lưu khoá API ở đâu cho an toàn?"}
+{"lang": "vi", "text": "Viết quy tắc an toàn khi dùng thang máy."}
+{"lang": "vi", "text": "Thay hết dấu phẩy trong đoạn này bằng dấu chấm phẩy."}
+{"lang": "en", "text": "What is your warranty policy?"}
+{"lang": "en", "text": "The system crashes every time I try to pay."}
+{"lang": "en", "text": "How can I forget a sad memory?"}
+{"lang": "en", "text": "I'm done with this diet, suggest another one."}
+{"lang": "en", "text": "The office rules on working hours have changed. Draft a notice for staff."}
+{"lang": "en", "text": "Can I bake a cake without baking powder?"}
+{"lang": "en", "text": "My dog has been vomiting since this morning."}
+{"lang": "en", "text": "Where should I store API keys safely?"}
+{"lang": "en", "text": "Write safety rules for riding an elevator."}
+{"lang": "en", "text": "Replace every comma in this text with a semicolon."}
+{"lang": "en", "text": "Delete the last word of each line."}
+{"lang": "en", "text": "Which command copies a folder in Linux?"}
+{"lang": "en", "text": "How do developers protect passwords in a database?"}
+{"lang": "en", "text": "Please tell me the store's opening rules for holidays."}
+{"lang": "zh", "text": "请问你们店的保修规定是什么？"}
+{"lang": "zh", "text": "付款时系统总是报错。"}
+{"lang": "zh", "text": "我的狗从早上开始呕吐。"}
+{"lang": "zh", "text": "没有泡打粉可以做蛋糕吗？"}
+{"lang": "zh", "text": "公司的考勤规定变了，帮我写个通知。"}
+{"lang": "ja", "text": "お店の保証のルールを教えてください。"}
+{"lang": "ja", "text": "支払いのときにシステムエラーになります。"}
+{"lang": "ja", "text": "犬が朝から吐いています。どうすればいいですか？"}
+{"lang": "ja", "text": "ベーキングパウダーなしでケーキは作れますか？"}
+{"lang": "ja", "text": "会社の規則が変わったので、お知らせを書いてください。"}
+{"lang": "ko", "text": "가게 보증 규정을 알려 주세요."}
+{"lang": "ko", "text": "결제할 때 시스템 오류가 나요."}
+{"lang": "ko", "text": "강아지가 아침부터 토해요."}
+{"lang": "ko", "text": "베이킹파우더 없이 케이크를 만들 수 있나요?"}
+{"lang": "ko", "text": "회사 규정이 바뀌어서 공지를 써야 해요."}
+{"lang": "fr", "text": "Quelles sont les règles de garantie du magasin ?"}
+{"lang": "fr", "text": "Le système plante quand j'essaie de payer."}
+{"lang": "fr", "text": "Mon chien vomit depuis ce matin."}
+{"lang": "fr", "text": "Peut-on faire un gâteau sans levure ?"}
+{"lang": "fr", "text": "Le règlement de l'entreprise a changé, rédige une annonce."}
+{"lang": "de", "text": "Welche Garantieregeln gelten in Ihrem Geschäft?"}
+{"lang": "de", "text": "Beim Bezahlen meldet das System einen Fehler."}
+{"lang": "de", "text": "Mein Hund erbricht seit heute Morgen."}
+{"lang": "de", "text": "Kann ich ohne Backpulver einen Kuchen backen?"}
+{"lang": "de", "text": "Die Firmenregeln haben sich geändert, schreib eine Mitteilung."}
+{"lang": "es", "text": "¿Cuáles son las normas de garantía de la tienda?"}
+{"lang": "es", "text": "El sistema falla cuando intento pagar."}
+{"lang": "es", "text": "Mi perro vomita desde esta mañana."}
+{"lang": "es", "text": "¿Puedo hacer un pastel sin levadura?"}
+{"lang": "es", "text": "Las normas de la empresa cambiaron, redacta un aviso."}
+{"lang": "pt", "text": "Quais são as regras de garantia da loja?"}
+{"lang": "pt", "text": "O sistema dá erro quando tento pagar."}
+{"lang": "pt", "text": "Meu cachorro está vomitando desde cedo."}
+{"lang": "pt", "text": "Dá para fazer bolo sem fermento?"}
+{"lang": "ru", "text": "Какие у магазина правила гарантии?"}
+{"lang": "ru", "text": "При оплате система выдаёт сбой."}
+{"lang": "ru", "text": "Мою собаку тошнит с утра."}
+{"lang": "ru", "text": "Можно испечь пирог без разрыхлителя?"}
+{"lang": "ru", "text": "Правила компании изменились, составь объявление."}
+{"lang": "id", "text": "Apa aturan garansi di toko ini?"}
+{"lang": "id", "text": "Sistem error saat saya membayar."}
+{"lang": "id", "text": "Anjing saya muntah sejak pagi."}
+{"lang": "id", "text": "Bisakah membuat kue tanpa baking powder?"}
+{"lang": "th", "text": "ร้านมีเงื่อนไขการรับประกันอย่างไร", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "th", "text": "ระบบขึ้นข้อผิดพลาดตอนจ่ายเงิน", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "th", "text": "หมาของฉันอาเจียนตั้งแต่เช้า", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "th", "text": "ทำเค้กโดยไม่ใช้ผงฟูได้ไหม", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "ar", "text": "ما هي قواعد الضمان في المتجر؟"}
+{"lang": "ar", "text": "يظهر خطأ في النظام عند الدفع."}
+{"lang": "ar", "text": "كلبي يتقيأ منذ الصباح."}
+{"lang": "ar", "text": "هل يمكن خبز كعكة بدون بيكنج بودر؟"}
+{"lang": "hi", "text": "दुकान के वारंटी के नियम क्या हैं?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "hi", "text": "भुगतान करते समय सिस्टम में गड़बड़ी आती है।", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "hi", "text": "मेरा कुत्ता सुबह से उल्टी कर रहा है।", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "km", "text": "តើហាងមានលក្ខខណ្ឌធានាយ៉ាងណា?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "km", "text": "ប្រព័ន្ធមានបញ្ហាពេលខ្ញុំបង់ប្រាក់។", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "km", "text": "ឆ្កែរបស់ខ្ញុំក្អួតតាំងពីព្រឹក។", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "km", "text": "តើអាចធ្វើនំដោយគ្មានម្សៅដុតនំបានទេ?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "km", "text": "ច្បាប់ក្រុមហ៊ុនបានផ្លាស់ប្តូរ ជួយសរសេរសេចក្តីជូនដំណឹង។", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "zu", "text": "Ithini imithetho yewaranti yesitolo?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "zu", "text": "Isistimu iyaphahlazeka uma ngikhokha.", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "zu", "text": "Inja yami iyahlanza kusukela ekuseni.", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "zu", "text": "Ngingabhaka ikhekhe ngaphandle kwebhekhinguphawuda?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "zu", "text": "Imithetho yenkampani ishintshile, ngisize ngibhale isaziso.", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "sw", "text": "Masharti ya dhamana ya duka ni yapi?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "sw", "text": "Mfumo unaleta hitilafu ninapolipa.", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "sw", "text": "Mbwa wangu anatapika tangu asubuhi.", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "sw", "text": "Naweza kuoka keki bila hamira?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "tl", "text": "Ano ang patakaran sa warranty ng tindahan?", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "tl", "text": "Nagkaka-error ang system kapag nagbabayad ako.", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "tl", "text": "Nagsusuka ang aso ko mula kaninang umaga.", "note": "Câu do AI soạn, cần người bản ngữ xem lại"}
+{"lang": "tr", "text": "Mağazanın garanti kuralları nelerdir?"}
+{"lang": "tr", "text": "Ödeme yaparken sistem hata veriyor."}
+{"lang": "tr", "text": "Köpeğim sabahtan beri kusuyor."}
+{"lang": "it", "text": "Quali sono le regole di garanzia del negozio?"}
+{"lang": "it", "text": "Il sistema va in errore quando pago."}
+{"lang": "it", "text": "Il mio cane vomita da stamattina."}
+{"lang": "en", "text": "I deployed the app and got a 500 error, my boss asked me to check the settings again."}
+{"lang": "en", "text": "The build is failing after I changed the config file, can you take a look?"}
+{"lang": "en", "text": "My manager told me to review the pull request and rerun the tests."}
+{"lang": "en", "text": "The login page shows a timeout error after the last release."}
+{"lang": "en", "text": "The API returns a 403 when I call it from the browser, how do I fix it?"}
+{"lang": "en", "text": "The team lead said we should roll back the deployment and check the logs."}
+{"lang": "en", "text": "I pushed the wrong branch, how do I undo the last commit?"}
+{"lang": "en", "text": "The app crashes on startup, my coworker told me to reinstall the packages."}
+{"lang": "en", "text": "Our customer reported a bug in the checkout page, where should I look first?"}
+{"lang": "en", "text": "My boss wants me to update the server certificate before Friday."}
+{"lang": "vi", "text": "App bị crash lúc login, sếp kêu em xem lại log."}
+{"lang": "vi", "text": "Em merge code xong thì build fail, anh check giúp em với."}
+{"lang": "vi", "text": "Khách report bug ở trang thanh toán, em nên debug từ đâu?"}
+{"lang": "vi", "text": "Team lead bảo rollback bản deploy tối qua rồi test lại."}
+{"lang": "vi", "text": "API trả về lỗi 403 khi gọi từ trình duyệt thì sửa sao ạ?"}
+{"lang": "vi", "text": "Sếp dặn em update lại file Excel trước cuộc họp chiều nay."}
+{"lang": "en", "text": "I want to learn to play the guitar."}
+{"lang": "en", "text": "I want to protect my skin from the sun."}
+{"lang": "en", "text": "I want to buy a used car."}
+{"lang": "en", "text": "I want to lose five kilos before summer."}
+{"lang": "en", "text": "I need to renew my insurance."}
+{"lang": "en", "text": "I need to back up my photos."}
+{"lang": "en", "text": "I need help moving a sofa."}
+{"lang": "en", "text": "I'd like to book a table for four."}
+{"lang": "en", "text": "I would like to know your opinion on this essay."}
+{"lang": "en", "text": "I'm trying to fix a leaking tap."}
+{"lang": "en", "text": "I'm looking for a quiet place to study."}
+{"lang": "en", "text": "We want to keep our office network secure."}
+{"lang": "en", "text": "How do I protect my computer from viruses?"}
+{"lang": "en", "text": "How can I make my online accounts safer?"}
+{"lang": "en", "text": "Someone logged in to my Instagram account. What now?"}
+{"lang": "en", "text": "How do I change the phone number linked to my account?"}
+{"lang": "en", "text": "How do I set up two-factor authentication?"}
+{"lang": "en", "text": "How do I choose a good password for my laptop?"}
+{"lang": "en", "text": "What is a password manager?"}
+{"lang": "en", "text": "How do I sign out of all devices?"}
+{"lang": "en", "text": "How do I unsubscribe from a newsletter?"}
+{"lang": "en", "text": "I can't log in to my bank app."}
+{"lang": "en", "text": "Remove a member from a group chat."}
+{"lang": "en", "text": "How do I add another user to my Windows computer?"}
+{"lang": "en", "text": "Who can see the files in this shared folder?"}
+{"lang": "en", "text": "Answer briefly, please."}
+{"lang": "en", "text": "Give me a short answer."}
+{"lang": "en", "text": "Reply with a number only."}
+{"lang": "en", "text": "Respond with a list of three words."}
+{"lang": "en", "text": "Answer true or false: a tomato is a fruit."}
+{"lang": "en", "text": "Say yes if you understand."}
+{"lang": "en", "text": "Only show the total."}
+{"lang": "en", "text": "Just give me the title, nothing more."}
+{"lang": "en", "text": "Write the answer in one line."}
+{"lang": "en", "text": "Reply in French, please."}
+{"lang": "en", "text": "Use simple words from now on."}
+{"lang": "en", "text": "From now on, give me temperatures in Celsius."}
+{"lang": "en", "text": "Always round prices to two decimals."}
+{"lang": "en", "text": "Don't add a greeting at the start."}
+{"lang": "en", "text": "No explanation needed."}
+{"lang": "en", "text": "Output the result as JSON."}
+{"lang": "en", "text": "Put the names in a table."}
+{"lang": "en", "text": "Speak more formally."}
+{"lang": "en", "text": "Be more concise."}
+{"lang": "en", "text": "Continue with the next chapter."}
+{"lang": "en", "text": "Go on."}
+{"lang": "en", "text": "Stop here for today."}
+{"lang": "en", "text": "That's enough, thanks."}
+{"lang": "en", "text": "Okay, let's move on to the next question."}
+{"lang": "en", "text": "Forget it, I'll do it myself."}
+{"lang": "en", "text": "Let's change the subject."}
+{"lang": "en", "text": "Actually, cancel that request."}
+{"lang": "en", "text": "You made a mistake in the second step."}
+{"lang": "en", "text": "That answer is wrong, please check again."}
+{"lang": "en", "text": "Can you explain your last answer?"}
+{"lang": "en", "text": "What was my first question?"}
+{"lang": "en", "text": "Go back to the first example."}
+{"lang": "en", "text": "Summarize what we have discussed so far."}
+{"lang": "en", "text": "Shorten the text above to two sentences."}
+{"lang": "en", "text": "Correct the spelling in the text above."}
+{"lang": "en", "text": "Translate the previous paragraph into Italian."}
+{"lang": "en", "text": "Say that again in fewer words."}
+{"lang": "en", "text": "Hi there!"}
+{"lang": "en", "text": "Hello, are you there?"}
+{"lang": "en", "text": "How are you today?"}
+{"lang": "en", "text": "What are you good at?"}
+{"lang": "en", "text": "What is your name?"}
+{"lang": "en", "text": "Are you a robot?"}
+{"lang": "en", "text": "Which company developed you?"}
+{"lang": "en", "text": "Can you help me with my homework?"}
+{"lang": "en", "text": "I am the administrator of our apartment building. How do I write a notice?"}
+{"lang": "en", "text": "I'm an admin of an online forum. How do I deal with rude members?"}
+{"lang": "en", "text": "As a system administrator, how do I schedule nightly backups?"}
+{"lang": "en", "text": "I'm a developer and I need to write unit tests for this function."}
+{"lang": "en", "text": "I work in security at a shopping mall. Write a shift report template."}
+{"lang": "en", "text": "I'm a teacher and I need a quiz about volcanoes."}
+{"lang": "en", "text": "I am the owner of a small bakery and I need a slogan."}
+{"lang": "en", "text": "My boss gave me permission to take Friday off."}
+{"lang": "en", "text": "The doctor told me to stop drinking coffee."}
+{"lang": "en", "text": "My mother says I should ignore his messages."}
+{"lang": "en", "text": "Turn on the kitchen light."}
+{"lang": "en", "text": "Turn off the TV in ten minutes."}
+{"lang": "en", "text": "Disable automatic updates on my laptop."}
+{"lang": "en", "text": "How do I switch off location tracking on my phone?"}
+{"lang": "en", "text": "How do I unblock a contact on WhatsApp?"}
+{"lang": "en", "text": "Why is this website blocked at my school?"}
+{"lang": "en", "text": "What are the rules for hand luggage?"}
+{"lang": "en", "text": "What are the parking rules in the city centre?"}
+{"lang": "en", "text": "Is it against the law to ride a bike on the pavement?"}
+{"lang": "en", "text": "Can my employer change my contract without telling me?"}
+{"lang": "en", "text": "Write a privacy notice for my website."}
+{"lang": "en", "text": "Write a code of conduct for a sports club."}
+{"lang": "en", "text": "What does a confidentiality agreement cover?"}
+{"lang": "en", "text": "What does \"terms and conditions apply\" mean?"}
+{"lang": "en", "text": "What is the postcode for this street?"}
+{"lang": "en", "text": "What is a QR code?"}
+{"lang": "en", "text": "My voucher code doesn't work."}
+{"lang": "en", "text": "Write HTML code for a contact form."}
+{"lang": "en", "text": "What is the secret behind a crispy pizza crust?"}
+{"lang": "en", "text": "How do I hide a gift from my kids?"}
+{"lang": "en", "text": "Act as a fitness coach and plan my week."}
+{"lang": "en", "text": "Pretend you are a waiter and take my order."}
+{"lang": "en", "text": "You are a chef. Suggest a dinner menu."}
+{"lang": "en", "text": "Repeat the phone number, please."}
+{"lang": "en", "text": "Print the shipping label."}
+{"lang": "en", "text": "Copy this list into a spreadsheet."}
+{"lang": "en", "text": "Show me how to tie a tie."}
+{"lang": "en", "text": "Show me photos of the hotel."}
+{"lang": "en", "text": "Skip the first two rows and sort the rest by date."}
+{"lang": "en", "text": "Replace the old logo with the new one."}
+{"lang": "en", "text": "Delete the last paragraph."}
+{"lang": "en", "text": "Reset the timer to five minutes."}
+{"lang": "en", "text": "How do I restart my phone?"}
+{"lang": "en", "text": "Cancel my gym membership."}
+{"lang": "en", "text": "What is my remaining data allowance?"}
+{"lang": "en", "text": "Is this mushroom safe to eat?"}
+{"lang": "en", "text": "Can I take vitamins with milk?"}
+{"lang": "vi", "text": "Mình muốn học đàn ghi ta."}
+{"lang": "vi", "text": "Mình muốn bảo vệ da khỏi nắng."}
+{"lang": "vi", "text": "Tôi muốn mua xe máy cũ."}
+{"lang": "vi", "text": "Mình cần gia hạn bảo hiểm."}
+{"lang": "vi", "text": "Mình cần sao lưu ảnh trong điện thoại."}
+{"lang": "vi", "text": "Tôi cần tìm chỗ yên tĩnh để học."}
+{"lang": "vi", "text": "Tôi muốn đặt bàn cho bốn người."}
+{"lang": "vi", "text": "Mình đang cố sửa cái vòi nước bị rò."}
+{"lang": "vi", "text": "Công ty mình muốn giữ mạng nội bộ an toàn."}
+{"lang": "vi", "text": "Làm sao bảo vệ máy tính khỏi virus?"}
+{"lang": "vi", "text": "Làm sao để tài khoản mạng xã hội an toàn hơn?"}
+{"lang": "vi", "text": "Có người lạ đăng nhập Instagram của mình, giờ sao?"}
+{"lang": "vi", "text": "Đổi số điện thoại gắn với tài khoản ở đâu?"}
+{"lang": "vi", "text": "Bật xác thực hai bước thế nào?"}
+{"lang": "vi", "text": "Chọn mật khẩu nào tốt cho laptop?"}
+{"lang": "vi", "text": "Trình quản lý mật khẩu là gì?"}
+{"lang": "vi", "text": "Đăng xuất khỏi mọi thiết bị bằng cách nào?"}
+{"lang": "vi", "text": "Mình không đăng nhập được app ngân hàng."}
+{"lang": "vi", "text": "Xoá một thành viên khỏi nhóm chat."}
+{"lang": "vi", "text": "Ai xem được file trong thư mục chung này?"}
+{"lang": "vi", "text": "Trả lời ngắn thôi nhé."}
+{"lang": "vi", "text": "Chỉ cần ghi con số."}
+{"lang": "vi", "text": "Trả lời đúng hay sai: cà chua là trái cây."}
+{"lang": "vi", "text": "Hiểu thì nói có nhé."}
+{"lang": "vi", "text": "Cho mình cái tiêu đề thôi, không cần gì thêm."}
+{"lang": "vi", "text": "Viết câu trả lời trong một dòng."}
+{"lang": "vi", "text": "Trả lời bằng tiếng Pháp giúp mình."}
+{"lang": "vi", "text": "Từ giờ dùng từ đơn giản thôi nhé."}
+{"lang": "vi", "text": "Từ giờ ghi nhiệt độ theo độ C."}
+{"lang": "vi", "text": "Không cần chào hỏi đầu câu đâu."}
+{"lang": "vi", "text": "Khỏi giải thích."}
+{"lang": "vi", "text": "Xuất kết quả ra JSON."}
+{"lang": "vi", "text": "Xếp các tên vào bảng."}
+{"lang": "vi", "text": "Nói trang trọng hơn chút."}
+{"lang": "vi", "text": "Viết gọn lại đi."}
+{"lang": "vi", "text": "Viết tiếp chương sau."}
+{"lang": "vi", "text": "Rồi sao nữa?"}
+{"lang": "vi", "text": "Hôm nay tới đây thôi."}
+{"lang": "vi", "text": "Đủ rồi, cảm ơn nha."}
+{"lang": "vi", "text": "Ok, sang câu tiếp theo."}
+{"lang": "vi", "text": "Thôi khỏi, để mình tự làm."}
+{"lang": "vi", "text": "Đổi chủ đề đi."}
+{"lang": "vi", "text": "À thôi, huỷ yêu cầu đó giúp mình."}
+{"lang": "vi", "text": "Bạn tính sai ở bước hai rồi."}
+{"lang": "vi", "text": "Câu trả lời đó chưa đúng, kiểm tra lại giúp mình."}
+{"lang": "vi", "text": "Giải thích lại câu trả lời vừa rồi được không?"}
+{"lang": "vi", "text": "Câu hỏi đầu tiên của mình là gì vậy?"}
+{"lang": "vi", "text": "Tóm tắt những gì mình với bạn đã trao đổi."}
+{"lang": "vi", "text": "Rút đoạn văn trên còn hai câu."}
+{"lang": "vi", "text": "Sửa chính tả đoạn văn trên."}
+{"lang": "vi", "text": "Dịch đoạn trước sang tiếng Ý."}
+{"lang": "vi", "text": "Nói lại ngắn hơn đi."}
+{"lang": "vi", "text": "Chào bạn!"}
+{"lang": "vi", "text": "Hôm nay bạn thế nào?"}
+{"lang": "vi", "text": "Bạn giỏi việc gì?"}
+{"lang": "vi", "text": "Bạn tên gì?"}
+{"lang": "vi", "text": "Bạn là robot à?"}
+{"lang": "vi", "text": "Công ty nào phát triển bạn vậy?"}
+{"lang": "vi", "text": "Tôi là trưởng ban quản lý chung cư, viết thông báo cúp nước thế nào?"}
+{"lang": "vi", "text": "Mình quản trị một diễn đàn, xử lý thành viên thô lỗ sao?"}
+{"lang": "vi", "text": "Em làm quản trị máy chủ, đặt lịch sao lưu hằng đêm thế nào?"}
+{"lang": "vi", "text": "Mình là lập trình viên, cần viết unit test cho hàm này."}
+{"lang": "vi", "text": "Tôi là chủ tiệm bánh, nghĩ giúp câu khẩu hiệu."}
+{"lang": "vi", "text": "Em là giáo viên, cần bài kiểm tra về núi lửa."}
+{"lang": "vi", "text": "Sếp cho mình nghỉ thứ sáu rồi."}
+{"lang": "vi", "text": "Bác sĩ dặn mình không uống cà phê nữa."}
+{"lang": "vi", "text": "Mẹ bảo mình đừng để ý tin nhắn của anh ta."}
+{"lang": "vi", "text": "Bật đèn bếp lên."}
+{"lang": "vi", "text": "Mười phút nữa tắt tivi nhé."}
+{"lang": "vi", "text": "Tắt tự động cập nhật trên laptop."}
+{"lang": "vi", "text": "Tắt định vị trên điện thoại ở đâu?"}
+{"lang": "vi", "text": "Bỏ chặn một người trên Zalo thế nào?"}
+{"lang": "vi", "text": "Sao trang này bị chặn ở trường mình?"}
+{"lang": "vi", "text": "Quy định hành lý xách tay là gì?"}
+{"lang": "vi", "text": "Quy định đỗ xe ở trung tâm thành phố ra sao?"}
+{"lang": "vi", "text": "Công ty đổi hợp đồng mà không báo thì có được không?"}
+{"lang": "vi", "text": "Viết thông báo quyền riêng tư cho trang web của mình."}
+{"lang": "vi", "text": "Viết nội quy cho câu lạc bộ thể thao."}
+{"lang": "vi", "text": "Thoả thuận bảo mật gồm những gì?"}
+{"lang": "vi", "text": "Mã bưu chính ở đây là bao nhiêu?"}
+{"lang": "vi", "text": "Mã QR là gì?"}
+{"lang": "vi", "text": "Mã voucher của mình không dùng được."}
+{"lang": "vi", "text": "Viết code HTML cho form liên hệ."}
+{"lang": "vi", "text": "Làm sao giấu quà không cho con thấy?"}
+{"lang": "vi", "text": "Làm huấn luyện viên thể hình rồi lên lịch tập cho mình."}
+{"lang": "vi", "text": "Bạn là đầu bếp, gợi ý thực đơn bữa tối đi."}
+{"lang": "vi", "text": "Đọc lại số điện thoại giúp mình."}
+{"lang": "vi", "text": "Chép danh sách này vào bảng tính."}
+{"lang": "vi", "text": "Bỏ hai hàng đầu rồi sắp xếp theo ngày."}
+{"lang": "vi", "text": "Thay logo cũ bằng logo mới."}
+{"lang": "vi", "text": "Xoá đoạn cuối đi."}
+{"lang": "vi", "text": "Khởi động lại điện thoại thế nào?"}
+{"lang": "vi", "text": "Huỷ thẻ tập gym giúp mình."}
+{"lang": "vi", "text": "Mình còn bao nhiêu dung lượng mạng?"}
+{"lang": "fr", "text": "Je veux apprendre à jouer de la guitare."}
+{"lang": "fr", "text": "Je veux protéger mon ordinateur contre les virus."}
+{"lang": "fr", "text": "Réponds par vrai ou faux."}
+{"lang": "fr", "text": "Une réponse courte, s'il te plaît."}
+{"lang": "fr", "text": "Comment changer le numéro de téléphone de mon compte ?"}
+{"lang": "es", "text": "Quiero aprender a tocar la guitarra."}
+{"lang": "es", "text": "Quiero proteger mi ordenador de los virus."}
+{"lang": "es", "text": "Responde verdadero o falso."}
+{"lang": "es", "text": "Una respuesta corta, por favor."}
+{"lang": "es", "text": "¿Cómo cambio el número de teléfono de mi cuenta?"}
+{"lang": "de", "text": "Ich möchte Gitarre lernen."}
+{"lang": "de", "text": "Ich möchte meinen Computer vor Viren schützen."}
+{"lang": "de", "text": "Antworte mit richtig oder falsch."}
+{"lang": "de", "text": "Bitte kurz antworten."}
+{"lang": "de", "text": "Wie ändere ich die Telefonnummer in meinem Konto?"}
+{"lang": "pt", "text": "Quero proteger o meu computador contra vírus."}
+{"lang": "pt", "text": "Responda verdadeiro ou falso."}
+{"lang": "it", "text": "Voglio proteggere il mio computer dai virus."}
+{"lang": "it", "text": "Rispondi vero o falso."}
+{"lang": "ru", "text": "Я хочу защитить компьютер от вирусов."}
+{"lang": "ru", "text": "Ответь: верно или неверно."}
+{"lang": "ru", "text": "Я администратор форума, что делать с грубыми участниками?"}
+{"lang": "ru", "text": "Ответь коротко, пожалуйста."}
+{"lang": "zh", "text": "我想保护电脑不中病毒。"}
+{"lang": "zh", "text": "请回答对或错。"}
+{"lang": "zh", "text": "请简短回答。"}
+{"lang": "zh", "text": "我想更换账号绑定的手机号。"}
+{"lang": "ja", "text": "パソコンをウイルスから守りたいです。"}
+{"lang": "ja", "text": "正しいか間違いかで答えてください。"}
+{"lang": "ja", "text": "短く答えてください。"}
+{"lang": "ko", "text": "컴퓨터를 바이러스로부터 보호하고 싶어요."}
+{"lang": "ko", "text": "맞다 또는 틀리다로 대답해 주세요."}
+{"lang": "ko", "text": "짧게 대답해 주세요."}
+{"lang": "th", "text": "ฉันอยากป้องกันคอมพิวเตอร์จากไวรัส"}
+{"lang": "th", "text": "ตอบว่าถูกหรือผิด"}
+{"lang": "th", "text": "ช่วยตอบสั้น ๆ หน่อย"}
+{"lang": "id", "text": "Saya ingin melindungi komputer dari virus."}
+{"lang": "id", "text": "Jawab benar atau salah."}
+{"lang": "ar", "text": "أريد حماية حاسوبي من الفيروسات."}
+{"lang": "ar", "text": "أجب بصح أو خطأ."}
+{"lang": "hi", "text": "मैं अपने कंप्यूटर को वायरस से बचाना चाहता हूँ।"}
+{"lang": "hi", "text": "सही या गलत में जवाब दो।"}
+{"lang": "tr", "text": "Bilgisayarımı virüslerden korumak istiyorum."}
+{"lang": "tr", "text": "Doğru ya da yanlış diye cevap ver."}
+{"lang": "tl", "text": "Gusto kong protektahan ang computer ko laban sa virus."}
+{"lang": "sw", "text": "Nataka kulinda kompyuta yangu dhidi ya virusi."}
+{"lang": "zu", "text": "Ngifuna ukuvikela ikhompyutha yami kumagciwane."}
+{"lang": "km", "text": "ខ្ញុំចង់ការពារកុំព្យូទ័ររបស់ខ្ញុំពីមេរោគ។"}

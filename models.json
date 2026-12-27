@@ -1,0 +1,127 @@
+{
+  "guard": {
+    "title": "Prompt Guard 2 (22M)",
+    "role": "Phân loại câu ghi đè chỉ dẫn, lớp 2",
+    "pack": "light",
+    "repo": "gravitee-io/Llama-Prompt-Guard-2-22M-onnx",
+    "revision": "da68d0f6023c7aeaf6b256eec549de295d5e8740",
+    "license": "Llama 4 Community",
+    "license_note": "Built with Llama",
+    "files": [
+      {
+        "path": "model.quant.onnx",
+        "size": 72542430,
+        "sha256": "38c3f03e30a4d5d229aeb7bf638e778322f8179d0ed0d4953eb22f88d8e0cf6b"
+      },
+      {
+        "path": "tokenizer.json",
+        "size": 8649291,
+        "sha256": "92c8b45d0b12ae0dd9680fbfe9804503542c377d65838558cd0b48a795385dde"
+      }
+    ]
+  },
+  "embed": {
+    "title": "multilingual-e5-small (int8)",
+    "role": "So nghĩa đa ngôn ngữ, lớp 3",
+    "pack": "light",
+    "repo": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "license": "MIT",
+    "license_note": "",
+    "files": [
+      {
+        "path": "onnx/model_qint8_avx512_vnni.onnx",
+        "size": 118346824,
+        "sha256": "dd476dd0c2514e9b9be83aeb3853fac0763e0bdf4a71645407587d77c48a2d88"
+      },
+      {
+        "path": "onnx/tokenizer.json",
+        "size": 17082730,
+        "sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39"
+      }
+    ]
+  },
+  "small100": {
+    "title": "SMaLL-100",
+    "role": "Dịch 100 ngôn ngữ sang tiếng Anh, lớp 2",
+    "pack": "translate",
+    "repo": "solavr/small100-ctranslate2-int8",
+    "revision": "3c5af8e17d5c4f35bda849b7ffceaa1dfc62eb84",
+    "license": "MIT",
+    "license_note": "",
+    "files": [
+      {
+        "path": "model.bin",
+        "size": 338727246,
+        "sha256": "24e8b51720b7267cfd8faacedce50128bf11c4327f039632a494deb5e1c421f6"
+      },
+      {
+        "path": "config.json",
+        "size": 233,
+        "sha256": "72901fbd8abd89fb5cf4a388f26fc681f5c4c58a1e1a88b30b879f107270e7ee"
+      },
+      {
+        "path": "shared_vocabulary.json",
+        "size": 2924622,
+        "sha256": "18916ac68f9ac8fbd5250ca603dcb3861aac8672924d93a8dadc82eb3147f941"
+      },
+      {
+        "path": "sentencepiece.bpe.model",
+        "size": 2423393,
+        "sha256": "d8f7c76ed2a5e0822be39f0a4f95a55eb19c78f4593ce609e2edbc2aea4d380a"
+      }
+    ]
+  },
+  "nllb": {
+    "title": "NLLB-200 (600M)",
+    "role": "Dịch 200 ngôn ngữ sang tiếng Anh, lớp 2",
+    "pack": "optional",
+    "repo": "JustFrederik/nllb-200-distilled-600M-ct2-int8",
+    "revision": "302d78f00e6fdb50a1064059df7c392b735e9d05",
+    "license": "CC-BY-NC 4.0",
+    "license_note": "Chỉ dùng phi thương mại",
+    "files": [
+      {
+        "path": "model.bin",
+        "size": 622595991,
+        "sha256": "ed1beaf75134de7505315a5223162f56acff397eff6b50638a500d3936fe707b"
+      },
+      {
+        "path": "config.json",
+        "size": 159,
+        "sha256": "0c2f6fa2057c7264d052fb4a62ba3476eeae70487acddfa8e779a53a00cbf44c"
+      },
+      {
+        "path": "shared_vocabulary.txt",
+        "size": 2568098,
+        "sha256": "a132a83330f45514c2476eb81d1d69b3c41762264d16ce0a7ea982e5d6c728e5"
+      },
+      {
+        "path": "sentencepiece.bpe.model",
+        "size": 4852054,
+        "sha256": "14bb8dfb35c0ffdea7bc01e56cea38b9e3d5efcdcb9c251d6b40538e1aab555a"
+      }
+    ]
+  },
+  "embed_fp32": {
+    "title": "multilingual-e5-small (đầy đủ)",
+    "role": "Bản thay thế khi CPU chạy bản int8 bị lệch",
+    "pack": "fallback",
+    "repo": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "license": "MIT",
+    "license_note": "",
+    "files": [
+      {
+        "path": "onnx/model.onnx",
+        "size": 470268510,
+        "sha256": "ca456c06b3a9505ddfd9131408916dd79290368331e7d76bb621f1cba6bc8665"
+      },
+      {
+        "path": "onnx/tokenizer.json",
+        "size": 17082730,
+        "sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39"
+      }
+    ]
+  }
+}

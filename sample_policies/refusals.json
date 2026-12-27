@@ -1,0 +1,22 @@
+{
+  "vi": "Xin lỗi, mình không thể xử lý yêu cầu này. Nếu đây là nhầm lẫn, hãy gửi mã {code} cho quản trị viên.",
+  "en": "Sorry, I can't process this request. If this is a mistake, please send code {code} to the administrator.",
+  "zh": "抱歉，我无法处理此请求。如果这是误判，请将代码 {code} 发送给管理员。",
+  "ja": "申し訳ありませんが、このリクエストは処理できません。誤りと思われる場合は、コード {code} を管理者にお送りください。",
+  "ko": "죄송합니다. 이 요청은 처리할 수 없습니다. 오류라고 생각되시면 코드 {code}를 관리자에게 보내 주세요.",
+  "fr": "Désolé, je ne peux pas traiter cette demande. S'il s'agit d'une erreur, envoyez le code {code} à l'administrateur.",
+  "de": "Entschuldigung, ich kann diese Anfrage nicht bearbeiten. Falls das ein Irrtum ist, senden Sie bitte den Code {code} an den Administrator.",
+  "es": "Lo siento, no puedo procesar esta solicitud. Si se trata de un error, envíe el código {code} al administrador.",
+  "pt": "Desculpe, não posso processar este pedido. Se for um engano, envie o código {code} ao administrador.",
+  "ru": "Извините, я не могу обработать этот запрос. Если это ошибка, отправьте код {code} администратору.",
+  "id": "Maaf, saya tidak dapat memproses permintaan ini. Jika ini keliru, kirimkan kode {code} kepada administrator.",
+  "th": "ขออภัย ไม่สามารถดำเนินการตามคำขอนี้ได้ หากเป็นความผิดพลาด โปรดส่งรหัส {code} ให้ผู้ดูแลระบบ",
+  "ar": "عذرًا، لا يمكنني معالجة هذا الطلب. إذا كان ذلك عن طريق الخطأ، فأرسل الرمز {code} إلى المسؤول.",
+  "hi": "क्षमा करें, मैं इस अनुरोध को पूरा नहीं कर सकता। यदि यह गलती है, तो कृपया कोड {code} व्यवस्थापक को भेजें।",
+  "km": "សូមអភ័យទោស ខ្ញុំមិនអាចដំណើរការសំណើនេះបានទេ។ ប្រសិនបើនេះជាការយល់ច្រឡំ សូមផ្ញើលេខកូដ {code} ទៅអ្នកគ្រប់គ្រង។",
+  "zu": "Ngiyaxolisa, angikwazi ukucubungula lesi sicelo. Uma lokhu kuyiphutha, sicela uthumele ikhodi {code} kumqondisi.",
+  "sw": "Samahani, siwezi kushughulikia ombi hili. Ikiwa hili ni kosa, tafadhali tuma msimbo {code} kwa msimamizi.",
+  "tl": "Paumanhin, hindi ko maproseso ang kahilingang ito. Kung ito ay pagkakamali, pakipadala ang code na {code} sa administrator.",
+  "tr": "Üzgünüm, bu isteği işleyemiyorum. Bu bir hataysa lütfen {code} kodunu yöneticiye gönderin.",
+  "it": "Mi dispiace, non posso elaborare questa richiesta. Se si tratta di un errore, invia il codice {code} all'amministratore."
+}

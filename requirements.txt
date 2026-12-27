@@ -1,0 +1,14 @@
+# Ghim đúng phiên bản đã chạy thử trên Windows 11, Python 3.12.10 (24/12/2026).
+# Chỉ chọn bản đã phát hành từ 14 ngày trở lên.
+fastapi==0.166.0
+uvicorn==0.56.0
+websockets==17.4
+httpx==0.29.0
+orjson==3.13.0
+numpy==2.5.5
+onnxruntime==1.32.0
+ctranslate2==4.9.2
+tokenizers==0.23.3
+sentencepiece==0.2.3
+lingua-language-detector==2.2.0
+faiss-cpu==1.16.1
