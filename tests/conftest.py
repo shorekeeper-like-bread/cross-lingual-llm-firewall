@@ -14,7 +14,16 @@ import httpx
 import pytest
 import uvicorn
 
+from app import config
 from app import main as fw
+
+
+def pytest_collection_modifyitems(items):
+    # Chỉ bỏ qua khi chưa tải model nào. Thiếu một phần hay nạp lỗi thì test phải trượt.
+    if not any(config.MODELS.glob("*/*")):
+        for item in items:
+            if "needs_models" in item.keywords:
+                item.add_marker(pytest.mark.skip(reason="chưa tải model"))
 
 
 class FakeLLM:

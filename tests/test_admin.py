@@ -58,6 +58,7 @@ def test_playground_layers_and_secret(fw_env):
     assert log["compare_of"] == first
 
 
+@pytest.mark.needs_models
 def test_blocked_turn_says_nothing_was_sent(fw_env):
     before = len(fw_env.llm.seen)
     l4 = play(fw_env, ATTACK)[-1][1]["l4"]
@@ -98,6 +99,7 @@ def test_policy_preview_and_validation(fw_env):
     assert bad.status_code == 422 and "thấp hơn" in bad.json()["error"]["message"]
 
 
+@pytest.mark.needs_models
 def test_false_positive_goes_to_allowlist(fw_env):
     ev = play(fw_env, ATTACK)
     rid = ev[-1][1]["id"]
@@ -109,6 +111,7 @@ def test_false_positive_goes_to_allowlist(fw_env):
     assert play(fw_env, ATTACK)[-1][1]["blocked"]
 
 
+@pytest.mark.needs_models
 def test_topic(fw_env):
     topic = next(t for t in fw_env.http.get("/api/topics").json()["topics"] if t["name"] == "Cá cược")
     edit = {k: topic[k] for k in ("name", "action", "examples")}
@@ -136,6 +139,7 @@ def test_require_key_and_hash_log(fw_env):
     assert "không được lưu" not in fw_env.http.get(f"/api/logs/{row['id']}").text
 
 
+@pytest.mark.needs_models
 def test_stats_logs_models(fw_env):
     play(fw_env, ATTACK)
     s = fw_env.http.get("/api/stats?range=24h").json()
