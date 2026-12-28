@@ -41,7 +41,7 @@ An AI wrote these prompts and no native speaker has reviewed them. Vietnamese is
 2. Double-click `setup.bat` once. It creates the environment and downloads the libraries and the checking models.
 3. Double-click `run.bat`. The browser opens the local page by itself.
 
-The interface and the step-by-step guide are in Vietnamese: [HUONG_DAN_NHANH.md](HUONG_DAN_NHANH.md).
+Step-by-step guide: [QUICK_START.md](QUICK_START.md). The interface is in Vietnamese, and the guide explains each label in English.
 
 Then point your client at the proxy:
 

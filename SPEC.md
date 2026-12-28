@@ -376,7 +376,7 @@ Nạp
   đến 8010. Chỉ mở trình duyệt khi /healthz trả 200.
 - Thư viện: fastapi, uvicorn, websockets, httpx, orjson, numpy, onnxruntime, ctranslate2, tokenizers,
   sentencepiece, lingua-language-detector, faiss-cpu. Chỉ để test: pytest, openai.
-- HUONG_DAN_NHANH.md: cách cài, chạy, nối Ollama, nối API khác, kịch bản 5 phút ở mục 19.
+- QUICK_START.md: cách cài, chạy, nối Ollama, nối API khác, kịch bản 5 phút ở mục 19.
 
 ## 18. Dữ liệu mẫu (sample_policies/)
 - attack_patterns.jsonl: từ 120 mẫu ghi đè, từ 12 ngôn ngữ.
@@ -422,7 +422,7 @@ Sau mỗi mốc: chạy test, ghi kết quả thật vào HANDOFF.md.
 
 ## 21. Cây thư mục
 ```
-  setup.bat  run.bat  requirements.txt  models.json  SPEC.md  HANDOFF.md  HUONG_DAN_NHANH.md
+  setup.bat  run.bat  requirements.txt  models.json  SPEC.md  HANDOFF.md  QUICK_START.md
   app/
     main.py            khởi động, kiểm Host và Origin, phục vụ giao diện
     config.py  db.py  schemas.py  admin_api.py  models_mgr.py
