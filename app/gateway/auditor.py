@@ -19,9 +19,14 @@ _MAX_SENTENCE = 400
 
 @lru_cache(maxsize=8192)
 def _fold(ch: str) -> str:
-    """Dạng so sánh của một ký tự: bỏ dấu, hoa thường, kiểu chữ. Chuỗi rỗng nếu không phải chữ hay số."""
+    """Dạng so sánh của một ký tự: bỏ dấu, hoa thường, kiểu chữ; chữ số của mọi hệ chữ về 0-9. Chuỗi rỗng nếu không phải chữ hay số."""
     flat = unicodedata.normalize("NFKD", ch).casefold().replace("đ", "d")
-    return "".join(c for c in unicodedata.normalize("NFKD", flat) if c.isalnum())
+    return "".join(str(unicodedata.decimal(c, c)) for c in unicodedata.normalize("NFKD", flat) if c.isalnum())
+
+
+def _in_word(ch: str) -> bool:
+    """Ký tự ghép thành từ. Chữ số luôn ghép, kể cả chữ số của hệ chữ viết liền như Khmer, Thái."""
+    return ch.isdecimal() or script_of(ch) not in NO_SPACE
 
 
 def fold(text: str) -> str:
@@ -91,7 +96,7 @@ def _tokens(text: str):
     word = ""
     for ch in text + " ":
         f = _fold(ch)
-        if f and script_of(ch) not in NO_SPACE:
+        if f and _in_word(ch):
             word += f
             continue
         if not f and unicodedata.category(ch)[0] in "M" or unicodedata.category(ch) == "Cf":
@@ -188,7 +193,7 @@ class Watcher:
                     self.leak = self.leak or kind
         if len(self.starts) > 4 * self.keep + 64:
             del self.starts[:-self.keep - 1]
-        if f and script_of(ch) not in NO_SPACE:
+        if f and _in_word(ch):
             if not self.word:
                 self.word_at = self.at
             self.word += f

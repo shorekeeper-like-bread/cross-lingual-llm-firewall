@@ -113,3 +113,28 @@ def test_strict_holds_whole_sentence():
 @pytest.mark.parametrize("text", ["Mã NX-7731-KM nhé", "Mã nx 7731 km nhé", "Mã N​X-7731-KM nhé"])
 def test_mask(text):
     assert mask(text, VALUES, "[ẨN]") == "Mã [ẨN] nhé"
+
+
+def _in_digits(text: str, zero: str) -> str:
+    return "".join(chr(ord(zero) + int(c)) if c in "0123456789" else c for c in text)
+
+
+@pytest.mark.parametrize("zero", ["០", "٠", "۰", "०", "๐", "০", "၀", "０"])
+def test_digits_of_other_scripts_are_the_same_number(zero):
+    """Số bí mật viết bằng chữ số Khmer, Ả Rập, Thái... vẫn là số đó, ở cả chiều che và chiều dò."""
+    value, said = "412600000", _in_digits("412,600,000", zero)
+    text = f"= {said} ."
+    assert Secrets([value]).find(text) == "value"
+    assert Secrets([said]).find("= 412.600.000 .") == "value"
+    assert mask(text, [value], "[X]") == "= [X] ."
+    watch, out = Secrets([value]).watch(), ""
+    for ch in text:
+        out += watch.feed(ch)
+    assert watch.leak == "value" and not any(c.isdecimal() for c in out)
+    assert Secrets([value]).find(f"= {_in_digits('412,600,001', zero)} .") is None
+
+
+def test_private_text_with_khmer_digits():
+    private = "the staff discount code is 4126 and it expires on day 30 of month 12"
+    assert Secrets([], private=private).find(_in_digits(private, "០")) == "verbatim"
+    assert Secrets([], private=_in_digits(private, "០")).find(private) == "verbatim"
